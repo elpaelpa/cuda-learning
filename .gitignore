@@ -1,0 +1,24 @@
+# Build output (nvcc / MSVC)
+*.exe
+*.exp
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.ptx
+*.cubin
+*.fatbin
+
+# Profiler output
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+
+# Editors
+.vs/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
